@@ -1,0 +1,190 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #F5F7FA;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 1000px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 12px;
+    display: flex;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+/* Left Side Styling */
+.left-side {
+    flex: 1;
+    background-color: #F5F7FA; /* Light grey to match the left panel */
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 40px;
+}
+
+.brand-name {
+    font-size: 24px;
+    font-weight: 700;
+    color: #4D4D4D;
+}
+
+.hero-content h1 {
+    font-size: 32px;
+    color: #4D4D4D;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    color: #717171;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.illustration img {
+    width: 100%;
+    max-width: 350px;
+    display: block;
+    margin-top: auto;
+}
+
+/* Right Side Styling */
+.right-side {
+    flex: 1;
+    padding: 60px;
+    display: flex;
+    align-items: center;
+}
+
+.form-container {
+    width: 100%;
+}
+
+.form-container h2 {
+    font-size: 28px;
+    color: #4D4D4D;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #717171;
+    font-size: 14px;
+    margin-bottom: 32px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    color: #4D4D4D;
+    margin-bottom: 8px;
+}
+
+.label-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.forgot-link {
+    font-size: 12px;
+    color: #4CAF4F;
+    text-decoration: none;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid #D9DBE1;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus {
+    border-color: #4CAF4F;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+.checkbox-group label {
+    font-size: 14px;
+    color: #717171;
+}
+
+.btn-primary {
+    width: 100%;
+    padding: 14px;
+    background-color: #4CAF4F; /* Your brand green */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.logo-icon{
+    height: 20px;
+}
+
+.btn-primary:hover {
+    background-color: #3d8c40;
+}
+
+.footer-text {
+    text-align: center;
+    margin-top: 24px;
+    font-size: 14px;
+    color: #717171;
+}
+
+.footer-text a {
+    color: #4CAF4F;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Responsive Design */
+@media (max-width: 850px) {
+    .card {
+        flex-direction: column;
+    }
+    .left-side {
+        display: none; /* Hide left side on small screens similar to many modern logins */
+    }
+    .right-side {
+        padding: 40px 20px;
+    }
+}

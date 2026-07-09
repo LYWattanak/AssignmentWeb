@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Nexcent</title>
+    <link rel="stylesheet" href="CSS/login.css">
+    <!-- Using Google Fonts to match the clean sans-serif look -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <!-- Left Side: Branding & Illustration -->
+            <div class="left-side">
+                <div class="brand">
+                    <img src="img/Icon.svg" alt="Logo" class="logo-icon"> <!-- Replace with your logo path -->
+                    <span class="brand-name">Nexcent</span>
+                </div>
+                <div class="hero-content">
+                    <h1>Welcome back to the community.</h1>
+                    <p>Login to continue growing your photography business and accessing exclusive lessons.</p>
+                </div>
+                <!-- You can reuse the illustration from your register page here -->
+                <div class="illustration">
+                    <img src="img/moblieLogin.svg" alt="Illustration"> 
+                </div>
+            </div>
+
+            <!-- Right Side: Login Form -->
+            <div class="right-side">
+                <div class="form-container">
+                    <h2>Login</h2>
+                    <p class="subtitle">Enter your credentials to access your account.</p>
+
+                    <form>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="name@company.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <div class="label-wrapper">
+                                <label for="password">Password</label>
+                                <a href="#" class="forgot-link">Forgot?</a>
+                            </div>
+                            <input type="password" id="password" placeholder="Enter your password" required>
+                        </div>
+
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="remember">
+                            <label for="remember">Remember me</label>
+                        </div>
+
+                        <button type="submit" class="btn-primary">Login Now &rarr;</button>
+                    </form>
+
+                    <p class="footer-text">
+                        Don't have an account? <a href="register.html">Register here</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
